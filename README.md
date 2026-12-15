@@ -56,7 +56,6 @@ Curieux et rigoureux, je cherche à progresser en conditions réelles au sein d'
 | **Anime & manga** | Toujours une série ou un manga en cours |
 | **Musique** | Présente dans toutes mes sessions de travail |
 | **Jeux vidéo** | PC, PS5 et mobile |
-| **Philosophie** | Penser, questionner, remettre en cause |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:ff4500,100:00c8ff" width="100%" alt="" />
 
