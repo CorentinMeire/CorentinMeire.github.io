@@ -44,12 +44,12 @@ Curieux et rigoureux, je cherche à progresser en conditions réelles au sein d'
 
 ## ▍Projets
 
-- **Site personnel** : thème feu & glace, en construction → [corentinmeire.github.io](https://corentinmeire.github.io)
-- **Projets cyber / réseau** : à venir dans les dépôts épinglés
+- **Site personnel** : [corentinmeire.github.io](https://corentinmeire.github.io)
+- **Projets cyber / réseau** : à venir...
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:ff4500,100:00c8ff" width="100%" alt="" />
 
-## ▍En dehors du terminal
+## ▍Passe temps
 
 | | |
 |---|---|
