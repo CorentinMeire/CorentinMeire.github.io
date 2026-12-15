@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00C8FF&center=true&vCenter=true&width=600&lines=Étudiant+en+R%26T+%F0%9F%8C%90;Futur+alternant+en+cybersécurité+%F0%9F%9B%A1%EF%B8%8F;Anime+%7C+Musique+%7C+Jeux+vidéo+%F0%9F%8E%A7" alt="Texte animé" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00C8FF&center=true&vCenter=true&width=600&lines=%C3%89tudiant+en+R%26T+%F0%9F%8C%90;Futur+alternant+en+cybers%C3%A9curit%C3%A9+%F0%9F%9B%A1%EF%B8%8F;Anime+%7C+Musique+%7C+Jeux+vid%C3%A9o+%F0%9F%8E%A7" alt="Texte animé" />
 </p>
 
 ---
@@ -18,6 +18,8 @@ Je suis étudiant en **BUT Réseaux & Télécommunications** et je me spécialis
 ## ❄️ Ce que je recherche
 
 🎯 Une **alternance en cybersécurité / réseau** pour **septembre 2027**, dans la région de Lille.
+
+📄 **CV et portfolio** : [voir ma présentation](https://github.com/CorentinMeire/NOM-DU-DEPOT/blob/main/NOM-DU-FICHIER)
 
 ## 🛠️ Ce que j'apprends
 
@@ -44,6 +46,7 @@ Je suis étudiant en **BUT Réseaux & Télécommunications** et je me spécialis
 
 ## 🚀 Projets
 
+- 📄 **CV et portfolio** : [ma présentation](https://github.com/CorentinMeire/NOM-DU-DEPOT/blob/main/NOM-DU-FICHIER)
 - 🌐 **Mon site personnel** : en construction, thème feu & glace → [CorentinMeire.github.io](https://corentinmeire.github.io)
 - 🔒 *D'autres projets cyber/réseau arrivent bientôt…*
 
