@@ -24,7 +24,7 @@
 <p>
   <img src="https://img.shields.io/badge/Python-112240?style=for-the-badge&logo=python&logoColor=64ffda" alt="Python" />
   <img src="https://img.shields.io/badge/Linux-112240?style=for-the-badge&logo=linux&logoColor=64ffda" alt="Linux" />
-  <img src="https://img.shields.io/badge/Shell-112240?style=for-the-badge&logo=gnubash&logoColor=64ffda" alt="Shell" />
+  <img src="https://img.shields.io/badge/Wireshark-112240?style=for-the-badge&logo=wireshark&logoColor=64ffda" alt="Wireshark" />
   <img src="https://img.shields.io/badge/Git-112240?style=for-the-badge&logo=git&logoColor=64ffda" alt="Git" />
   <img src="https://img.shields.io/badge/VS%20Code-112240?style=for-the-badge&logo=visualstudiocode&logoColor=64ffda" alt="VS Code" />
 </p>
