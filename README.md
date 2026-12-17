@@ -54,9 +54,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/TON-PROFIL"><img src="https://img.shields.io/badge/LinkedIn-112240?style=for-the-badge&logo=linkedin&logoColor=64ffda" alt="LinkedIn" /></a>
-  <a href="mailto:corentinmeire.pro@gmail.com"><img src="https://img.shields.io/badge/Email-112240?style=for-the-badge&logo=gmail&logoColor=64ffda" alt="Email" /></a>
+  <a href="mailto:corentinmeire.pro@gmail.com"><img src="https://img.shields.io/badge/corentinmeire.pro%40gmail.com-112240?style=for-the-badge&logo=gmail&logoColor=64ffda" alt="Email : corentinmeire.pro@gmail.com" /></a>
 </p>
-
-Email : corentinmeire.pro@gmail.com
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1f6feb,50:112240,100:0a192f&section=footer" width="100%" alt="" />
