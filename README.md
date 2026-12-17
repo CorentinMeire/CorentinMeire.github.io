@@ -31,17 +31,12 @@
   <img src="https://img.shields.io/badge/VS%20Code-112240?style=for-the-badge&logo=visualstudiocode&logoColor=64ffda" alt="VS Code" />
 </p>
 
-<table align="center">
-  <thead>
-    <tr><th>Domaine</th><th>Détail</th></tr>
-  </thead>
-  <tbody>
-    <tr><td><b>Réseaux</b></td><td>Protocoles, routage &amp; analyse de trames (Wireshark)</td></tr>
-    <tr><td><b>Systèmes</b></td><td>Linux &amp; Windows</td></tr>
-    <tr><td><b>Programmation</b></td><td>Python (VS Code) &amp; Git (GitHub, GitLab)</td></tr>
-    <tr><td><b>Électronique &amp; transmission</b></td><td>Circuits &amp; simulation (LTspice &amp; WaveForms)</td></tr>
-  </tbody>
-</table>
+<p align="center">
+  <b>Réseaux</b> : protocoles, routage &amp; analyse de trames (Wireshark)<br />
+  <b>Systèmes</b> : Linux &amp; Windows<br />
+  <b>Programmation</b> : Python (VS Code) &amp; Git (GitHub, GitLab)<br />
+  <b>Électronique &amp; transmission</b> : circuits &amp; simulation (LTspice &amp; WaveForms)
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Projets&fontColor=64ffda&fontSize=20&fontAlign=50&fontAlignY=52" width="100%" alt="Projets" />
 
@@ -53,16 +48,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Passe-temps&fontColor=64ffda&fontSize=20&fontAlign=50&fontAlignY=52" width="100%" alt="Passe-temps" />
 
-<table align="center">
-  <thead>
-    <tr><th>Loisir</th><th>En bref</th></tr>
-  </thead>
-  <tbody>
-    <tr><td><b>Anime &amp; manga</b></td><td>Toujours une série ou un manga en cours</td></tr>
-    <tr><td><b>Musique</b></td><td>Toujours dans mes écouteurs</td></tr>
-    <tr><td><b>Jeux vidéo</b></td><td>PC, PS5 et mobile</td></tr>
-  </tbody>
-</table>
+<p align="center">
+  <b>Anime &amp; manga</b> : toujours une série ou un manga en cours<br />
+  <b>Musique</b> : toujours dans mes écouteurs<br />
+  <b>Jeux vidéo</b> : PC, PS5 et mobile
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Contact&fontColor=64ffda&fontSize=20&fontAlign=50&fontAlignY=52" width="100%" alt="Contact" />
 
