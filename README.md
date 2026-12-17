@@ -12,23 +12,14 @@
   <img src="https://img.shields.io/badge/Zone-Lille-0a192f?style=for-the-badge&labelColor=1f6feb" alt="Zone : Lille" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/CorentinMeire/CorentinMeire.github.io/tree/main/SAE104/"><img src="https://img.shields.io/badge/CV_%26_Portfolio-0a192f?style=for-the-badge&logo=googlechrome&logoColor=64ffda&labelColor=1f6feb" alt="CV et Portfolio" /></a>
-  <a href="https://github.com/CorentinMeire/CorentinMeire.github.io/tree/main"><img src="https://img.shields.io/badge/Site_personnel-0a192f?style=for-the-badge&logo=github&logoColor=64ffda&labelColor=1f6feb" alt="Site personnel" /></a>
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=%C3%80%20propos&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="À propos" />
 
-```bash
-$ whoami
-corentin_meire — étudiant BUT R&T, futur alternant en cybersécurité
+- Étudiant en **BUT Réseaux & Télécommunications**
+- Spécialisation progressive vers la **cybersécurité**
+- À la recherche d'une **alternance** à partir de **septembre 2027**, dans la région de Lille
+- Curieux et rigoureux, je cherche à progresser en conditions réelles au sein d'une équipe technique
 
-$ cat objectif.txt
-Comprendre comment les systèmes communiquent, comment on les protège
-et comment on les met à l'épreuve.
-```
-
-Je me spécialise progressivement vers la **cybersécurité**. Curieux et rigoureux, je cherche à progresser en conditions réelles au sein d'une équipe technique.
+J'aime comprendre comment les systèmes communiquent, comment on les protège et comment on les met à l'épreuve.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Comp%C3%A9tences&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Compétences" />
 
@@ -51,7 +42,7 @@ Je me spécialise progressivement vers la **cybersécurité**. Curieux et rigour
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Projets&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Projets" />
 
 - **CV et portfolio** → [Présentation](https://corentinmeire.github.io/SAE104/)
-- **Site personnel** → [Github](https://corentinmeire.github.io/)
+- **Site personnel** → [corentinmeire.github.io](https://corentinmeire.github.io/)
 - **Projets cyber / réseau** : à venir...
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Passe-temps&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Passe-temps" />
