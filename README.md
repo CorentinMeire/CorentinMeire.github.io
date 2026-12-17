@@ -12,6 +12,10 @@
   <img src="https://img.shields.io/badge/Zone-Lille-0a192f?style=for-the-badge&labelColor=1f6feb" alt="Zone : Lille" />
 </p>
 
+<p align="center">
+  <a href="https://corentinmeire.github.io"><img src="https://img.shields.io/badge/Voir_mon_CV_%26_portfolio-0a192f?style=for-the-badge&logo=googlechrome&logoColor=64ffda&labelColor=1f6feb" alt="Voir mon CV et portfolio" /></a>
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=%C3%80%20propos&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="À propos" />
 
 ```bash
@@ -45,10 +49,10 @@ Je me spécialise progressivement vers la **cybersécurité**. Curieux et rigour
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Projets&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Projets" />
 
-- **Site personnel** : en construction → [corentinmeire.github.io](https://corentinmeire.github.io)
+- **Site de présentation, CV et portfolio** → [corentinmeire.github.io](https://corentinmeire.github.io)
 - **Projets cyber / réseau** : à venir...
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Passe%20-%20temps%20&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Passe-temps" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Passe-temps&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Passe-temps" />
 
 | | |
 |---|---|
