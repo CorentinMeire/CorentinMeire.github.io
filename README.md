@@ -16,10 +16,8 @@
 
 - Étudiant en **BUT Réseaux & Télécommunications**
 - Spécialisation progressive vers la **cybersécurité**
-- À la recherche d'une **alternance** à partir de **septembre 2027**, dans la région de Lille
+- À la recherche d'une **alternance** à partir de **septembre 2027**
 - Curieux et rigoureux, je cherche à progresser en conditions réelles au sein d'une équipe technique
-
-J'aime comprendre comment les systèmes communiquent, comment on les protège et comment on les met à l'épreuve.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Comp%C3%A9tences&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Compétences" />
 
