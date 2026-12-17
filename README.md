@@ -9,7 +9,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Recherche-Alternance_cyber_%2F_r%C3%A9seau-0a192f?style=for-the-badge&labelColor=1f6feb" alt="Recherche une alternance cyber / réseau" />
   <img src="https://img.shields.io/badge/Rentr%C3%A9e-Septembre_2027-0a192f?style=for-the-badge&labelColor=1f6feb" alt="Rentrée septembre 2027" />
-  <img src="https://img.shields.io/badge/Zone-Lille-0a192f?style=for-the-badge&labelColor=1f6feb" alt="Zone : Lille" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=%C3%80%20propos&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="À propos" />
