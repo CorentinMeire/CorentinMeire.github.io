@@ -1,36 +1,39 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,55:1e3a5f,100:00c8ff&text=Corentin%20Meire&fontColor=ffffff&fontSize=50&fontAlignY=40&desc=R%C3%A9seaux%20%26%20Cybers%C3%A9curit%C3%A9&descAlignY=60&descSize=20&animation=fadeIn" alt="Corentin Meire, réseaux et cybersécurité" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0a192f,50:112240,100:1f6feb&text=Corentin%20Meire&fontColor=ffffff&fontSize=54&fontAlignY=38&desc=R%C3%A9seaux%20%C2%B7%20Cybers%C3%A9curit%C3%A9&descColor=64ffda&descAlignY=58&descSize=22&animation=fadeIn" alt="Corentin Meire, réseaux et cybersécurité" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=00C8FF&center=true&vCenter=true&width=640&lines=%C3%89tudiant+BUT+R%C3%A9seaux+%26+T%C3%A9l%C3%A9coms;Cybers%C3%A9curit%C3%A9+%C2%B7+R%C3%A9seaux+%C2%B7+Linux;Alternance+recherch%C3%A9e+%E2%80%94+septembre+2027" alt="Présentation animée" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=64FFDA&center=true&vCenter=true&width=640&lines=%C3%89tudiant+BUT+R%C3%A9seaux+%26+T%C3%A9l%C3%A9coms;Cybers%C3%A9curit%C3%A9+%C2%B7+R%C3%A9seaux+%C2%B7+Linux;Alternance+recherch%C3%A9e+%E2%80%94+septembre+2027" alt="Présentation animée" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Recherche-Alternance_cyber_%2F_r%C3%A9seau-0d1117?style=for-the-badge&labelColor=ff4500" alt="Recherche une alternance cyber / réseau" />
-  <img src="https://img.shields.io/badge/Rentr%C3%A9e-Septembre_2027-0d1117?style=for-the-badge&labelColor=0891b2" alt="Rentrée septembre 2027" />
-  <img src="https://img.shields.io/badge/Zone-Lille-0d1117?style=for-the-badge&labelColor=ff4500" alt="Zone : Lille" />
+  <img src="https://img.shields.io/badge/Recherche-Alternance_cyber_%2F_r%C3%A9seau-0a192f?style=for-the-badge&labelColor=1f6feb" alt="Recherche une alternance cyber / réseau" />
+  <img src="https://img.shields.io/badge/Rentr%C3%A9e-Septembre_2027-0a192f?style=for-the-badge&labelColor=1f6feb" alt="Rentrée septembre 2027" />
+  <img src="https://img.shields.io/badge/Zone-Lille-0a192f?style=for-the-badge&labelColor=1f6feb" alt="Zone : Lille" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:ff4500,100:00c8ff" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=%C3%80%20propos&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="À propos" />
 
-## ▍À propos
+```bash
+$ whoami
+corentin_meire — étudiant BUT R&T, futur alternant en cybersécurité
 
-Étudiant en **BUT Réseaux & Télécommunications**, je me spécialise progressivement vers la **cybersécurité**. J'aime comprendre comment les systèmes communiquent, comment on les protège… et comment on les met à l'épreuve.
+$ cat objectif.txt
+Comprendre comment les systèmes communiquent, comment on les protège
+et comment on les met à l'épreuve.
+```
 
-Curieux et rigoureux, je cherche à progresser en conditions réelles au sein d'une équipe technique.
+Je me spécialise progressivement vers la **cybersécurité**. Curieux et rigoureux, je cherche à progresser en conditions réelles au sein d'une équipe technique.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:ff4500,100:00c8ff" width="100%" alt="" />
-
-## ▍Compétences
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Comp%C3%A9tences&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Compétences" />
 
 <p>
-  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00c8ff" alt="Python" />
-  <img src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=ff4500" alt="Linux" />
-  <img src="https://img.shields.io/badge/Shell-0d1117?style=for-the-badge&logo=gnubash&logoColor=00c8ff" alt="Shell" />
-  <img src="https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=ff4500" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00c8ff" alt="Git" />
-  <img src="https://img.shields.io/badge/VS%20Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=ff4500" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Python-112240?style=for-the-badge&logo=python&logoColor=64ffda" alt="Python" />
+  <img src="https://img.shields.io/badge/Linux-112240?style=for-the-badge&logo=linux&logoColor=64ffda" alt="Linux" />
+  <img src="https://img.shields.io/badge/Shell-112240?style=for-the-badge&logo=gnubash&logoColor=64ffda" alt="Shell" />
+  <img src="https://img.shields.io/badge/Wireshark-112240?style=for-the-badge&logo=wireshark&logoColor=64ffda" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Git-112240?style=for-the-badge&logo=git&logoColor=64ffda" alt="Git" />
+  <img src="https://img.shields.io/badge/VS%20Code-112240?style=for-the-badge&logo=visualstudiocode&logoColor=64ffda" alt="VS Code" />
 </p>
 
 | Domaine | Détail |
@@ -40,37 +43,25 @@ Curieux et rigoureux, je cherche à progresser en conditions réelles au sein d'
 | **Programmation** | Python, validation de données (ex. adresses IPv4) |
 | **Électronique & transmission** | Circuits, simulation (LTspice, Simulink) |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:ff4500,100:00c8ff" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Projets&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Projets" />
 
-## ▍Projets
+- **Site personnel** : en construction → [corentinmeire.github.io](https://corentinmeire.github.io)
+- **Projets cyber / réseau** : à venir dans les dépôts épinglés
 
-- **Site personnel** : [corentinmeire.github.io](https://corentinmeire.github.io)
-- **Projets cyber / réseau** : à venir...
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:ff4500,100:00c8ff" width="100%" alt="" />
-
-## ▍Passe temps
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=En%20dehors%20du%20terminal&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="En dehors du terminal" />
 
 | | |
 |---|---|
 | **Anime & manga** | Toujours une série ou un manga en cours |
 | **Musique** | Présente dans toutes mes sessions de travail |
 | **Jeux vidéo** | PC, PS5 et mobile |
+| **Philosophie** | Penser, questionner, remettre en cause |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:ff4500,100:00c8ff" width="100%" alt="" />
-
-## ▍Contact
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Contact&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Contact" />
 
 <p>
-  <a href="https://www.linkedin.com/in/TON-PROFIL"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00c8ff" alt="LinkedIn" /></a>
-  <a href="mailto:TON-EMAIL"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ff4500" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/TON-PROFIL"><img src="https://img.shields.io/badge/LinkedIn-112240?style=for-the-badge&logo=linkedin&logoColor=64ffda" alt="LinkedIn" /></a>
+  <a href="mailto:TON-EMAIL"><img src="https://img.shields.io/badge/Email-112240?style=for-the-badge&logo=gmail&logoColor=64ffda" alt="Email" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:00c8ff,55:1e3a5f,100:0d1117&section=footer" width="100%" alt="" />
-
-<!--
-Optionnel, quand tu auras de l'activité sur ton GitHub :
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CorentinMeire&show_icons=true&theme=transparent&hide_border=true&title_color=00c8ff&icon_color=ff4500&text_color=c9d1d9" alt="Stats GitHub" />
-</p>
--->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1f6feb,50:112240,100:0a192f&section=footer" width="100%" alt="" />
