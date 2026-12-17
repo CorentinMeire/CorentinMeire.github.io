@@ -9,13 +9,14 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Recherche-Alternance_cyber_%2F_r%C3%A9seau-0a192f?style=for-the-badge&labelColor=1f6feb" alt="Recherche une alternance cyber / réseau" />
   <img src="https://img.shields.io/badge/Rentr%C3%A9e-Septembre_2027-0a192f?style=for-the-badge&labelColor=1f6feb" alt="Rentrée septembre 2027" />
+  <img src="https://img.shields.io/badge/Zone-Hauts--de--France-0a192f?style=for-the-badge&labelColor=1f6feb" alt="Zone : Hauts-de-France" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=%C3%80%20propos&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="À propos" />
 
 - Étudiant en **BUT Réseaux & Télécommunications**
 - Spécialisation progressive vers la **cybersécurité**
-- À la recherche d'une **alternance** à partir de **septembre 2027**
+- À la recherche d'une **alternance** à partir de **septembre 2027**, en **Hauts-de-France**
 - Curieux et rigoureux, je cherche à progresser en conditions réelles au sein d'une équipe technique
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Comp%C3%A9tences&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Compétences" />
@@ -30,10 +31,10 @@
 
 | Domaine | Détail |
 |---|---|
-| **Réseaux** | Protocole, routage & analyse de trames (Wireshark)|
+| **Réseaux** | Protocoles, routage & analyse de trames (Wireshark) |
 | **Systèmes** | Linux & Windows |
-| **Programmation** | Github x Gitlab & Python (Visual Studios Code) |
-| **Électronique & transmission** | Circuits & simulation (LTspice & Waveforms) |
+| **Programmation** | Python (VS Code) & Git (GitHub, GitLab) |
+| **Électronique & transmission** | Circuits & simulation (LTspice & WaveForms) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Projets&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Projets" />
 
@@ -46,7 +47,7 @@
 | | |
 |---|---|
 | **Anime & manga** | Toujours une série ou un manga en cours |
-| **Musique** | Toujours présente quand je peux  |
+| **Musique** | Toujours dans mes écouteurs |
 | **Jeux vidéo** | PC, PS5 et mobile |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Contact&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Contact" />
