@@ -25,17 +25,16 @@
   <img src="https://img.shields.io/badge/Python-112240?style=for-the-badge&logo=python&logoColor=64ffda" alt="Python" />
   <img src="https://img.shields.io/badge/Linux-112240?style=for-the-badge&logo=linux&logoColor=64ffda" alt="Linux" />
   <img src="https://img.shields.io/badge/Shell-112240?style=for-the-badge&logo=gnubash&logoColor=64ffda" alt="Shell" />
-  <img src="https://img.shields.io/badge/Wireshark-112240?style=for-the-badge&logo=wireshark&logoColor=64ffda" alt="Wireshark" />
   <img src="https://img.shields.io/badge/Git-112240?style=for-the-badge&logo=git&logoColor=64ffda" alt="Git" />
   <img src="https://img.shields.io/badge/VS%20Code-112240?style=for-the-badge&logo=visualstudiocode&logoColor=64ffda" alt="VS Code" />
 </p>
 
 | Domaine | Détail |
 |---|---|
-| **Réseaux** | DHCP, DNS, routage, proxy, analyse de trames |
-| **Systèmes** | Linux, ligne de commande, droits, processus, scripts shell |
-| **Programmation** | Python, validation de données (ex. adresses IPv4) |
-| **Électronique & transmission** | Circuits, simulation (LTspice, Simulink) |
+| **Réseaux** | Protocole, routage & analyse de trames (Wireshark)|
+| **Systèmes** | Linux & Windows |
+| **Programmation** | Github x Gutlab & Python (Visual Studios Code) |
+| **Électronique & transmission** | Circuits & simulation (LTspice & Waveforms) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Projets&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Projets" />
 
@@ -48,7 +47,7 @@
 | | |
 |---|---|
 | **Anime & manga** | Toujours une série ou un manga en cours |
-| **Musique** | Présente dans toutes mes sessions de travail |
+| **Musique** | Toujours présente quand je peux  |
 | **Jeux vidéo** | PC, PS5 et mobile |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Contact&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Contact" />
