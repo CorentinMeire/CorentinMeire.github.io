@@ -14,20 +14,24 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=%C3%80%20propos&fontColor=64ffda&fontSize=20&fontAlign=50&fontAlignY=52" width="100%" alt="À propos" />
 
-- Étudiant en **BUT Réseaux & Télécommunications**
-- Spécialisation progressive vers la **cybersécurité**
-- À la recherche d'une **alternance** à partir de **septembre 2027**, en **Hauts-de-France**
-- Curieux et rigoureux, je cherche à progresser en conditions réelles au sein d'une équipe technique
+<p align="center">
+  Étudiant en <b>BUT Réseaux &amp; Télécommunications</b><br />
+  Spécialisation progressive vers la <b>cybersécurité</b><br />
+  À la recherche d'une <b>alternance</b> à partir de <b>septembre 2027</b>, en <b>Hauts-de-France</b><br />
+  Curieux et rigoureux, je cherche à progresser en conditions réelles au sein d'une équipe technique
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Comp%C3%A9tences&fontColor=64ffda&fontSize=20&fontAlign=50&fontAlignY=52" width="100%" alt="Compétences" />
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Python-112240?style=for-the-badge&logo=python&logoColor=64ffda" alt="Python" />
   <img src="https://img.shields.io/badge/Linux-112240?style=for-the-badge&logo=linux&logoColor=64ffda" alt="Linux" />
   <img src="https://img.shields.io/badge/Wireshark-112240?style=for-the-badge&logo=wireshark&logoColor=64ffda" alt="Wireshark" />
   <img src="https://img.shields.io/badge/Git-112240?style=for-the-badge&logo=git&logoColor=64ffda" alt="Git" />
   <img src="https://img.shields.io/badge/VS%20Code-112240?style=for-the-badge&logo=visualstudiocode&logoColor=64ffda" alt="VS Code" />
 </p>
+
+<div align="center">
 
 | Domaine | Détail |
 |---|---|
@@ -36,23 +40,31 @@
 | **Programmation** | Python (VS Code) & Git (GitHub, GitLab) |
 | **Électronique & transmission** | Circuits & simulation (LTspice & WaveForms) |
 
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Projets&fontColor=64ffda&fontSize=20&fontAlign=50&fontAlignY=52" width="100%" alt="Projets" />
 
-- **CV et portfolio** → [Présentation](https://corentinmeire.github.io/SAE104/)
-- **Site personnel** → [corentinmeire.github.io](https://corentinmeire.github.io/)
-- **Projets cyber / réseau** : à venir...
+<p align="center">
+  <b>CV et portfolio</b> → <a href="https://corentinmeire.github.io/SAE104/">Présentation</a><br />
+  <b>Site personnel</b> → <a href="https://corentinmeire.github.io/">corentinmeire.github.io</a><br />
+  <b>Projets cyber / réseau</b> : à venir...
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Passe-temps&fontColor=64ffda&fontSize=20&fontAlign=50&fontAlignY=52" width="100%" alt="Passe-temps" />
 
-| | |
+<div align="center">
+
+| Loisir | En bref |
 |---|---|
 | **Anime & manga** | Toujours une série ou un manga en cours |
 | **Musique** | Toujours dans mes écouteurs |
 | **Jeux vidéo** | PC, PS5 et mobile |
 
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Contact&fontColor=64ffda&fontSize=20&fontAlign=50&fontAlignY=52" width="100%" alt="Contact" />
 
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/corentin-meire-759791456"><img src="https://img.shields.io/badge/LinkedIn-112240?style=for-the-badge&logo=linkedin&logoColor=64ffda" alt="LinkedIn" /></a>
   <a href="mailto:corentinmeire.pro@gmail.com"><img src="https://img.shields.io/badge/corentinmeire.pro%40gmail.com-112240?style=for-the-badge&logo=gmail&logoColor=64ffda" alt="Email : corentinmeire.pro@gmail.com" /></a>
 </p>
