@@ -12,14 +12,14 @@
   <img src="https://img.shields.io/badge/Zone-Hauts--de--France-0a192f?style=for-the-badge&labelColor=1f6feb" alt="Zone : Hauts-de-France" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=%C3%80%20propos&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="À propos" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=%C3%80%20propos&fontColor=64ffda&fontSize=20&fontAlign=50&fontAlignY=52" width="100%" alt="À propos" />
 
 - Étudiant en **BUT Réseaux & Télécommunications**
 - Spécialisation progressive vers la **cybersécurité**
 - À la recherche d'une **alternance** à partir de **septembre 2027**, en **Hauts-de-France**
 - Curieux et rigoureux, je cherche à progresser en conditions réelles au sein d'une équipe technique
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Comp%C3%A9tences&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Compétences" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Comp%C3%A9tences&fontColor=64ffda&fontSize=20&fontAlign=50&fontAlignY=52" width="100%" alt="Compétences" />
 
 <p>
   <img src="https://img.shields.io/badge/Python-112240?style=for-the-badge&logo=python&logoColor=64ffda" alt="Python" />
@@ -36,13 +36,13 @@
 | **Programmation** | Python (VS Code) & Git (GitHub, GitLab) |
 | **Électronique & transmission** | Circuits & simulation (LTspice & WaveForms) |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Projets&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Projets" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Projets&fontColor=64ffda&fontSize=20&fontAlign=50&fontAlignY=52" width="100%" alt="Projets" />
 
 - **CV et portfolio** → [Présentation](https://corentinmeire.github.io/SAE104/)
 - **Site personnel** → [corentinmeire.github.io](https://corentinmeire.github.io/)
 - **Projets cyber / réseau** : à venir...
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Passe-temps&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Passe-temps" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Passe-temps&fontColor=64ffda&fontSize=20&fontAlign=50&fontAlignY=52" width="100%" alt="Passe-temps" />
 
 | | |
 |---|---|
@@ -50,7 +50,7 @@
 | **Musique** | Toujours dans mes écouteurs |
 | **Jeux vidéo** | PC, PS5 et mobile |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Contact&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Contact" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Contact&fontColor=64ffda&fontSize=20&fontAlign=50&fontAlignY=52" width="100%" alt="Contact" />
 
 <p>
   <a href="https://www.linkedin.com/in/corentin-meire-759791456"><img src="https://img.shields.io/badge/LinkedIn-112240?style=for-the-badge&logo=linkedin&logoColor=64ffda" alt="LinkedIn" /></a>
