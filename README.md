@@ -48,9 +48,9 @@ Je me spécialise progressivement vers la **cybersécurité**. Curieux et rigour
 - **Site personnel** : en construction → [corentinmeire.github.io](https://corentinmeire.github.io)
 - **Projets cyber / réseau** : à venir dans les dépôts épinglés
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=En%20dehors%20du%20terminal&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="En dehors du terminal" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=En%20dehors%20du%20terminal&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Passe-temps" />
 
-| Passe-temps |
+| | |
 |---|---|
 | **Anime & manga** | Toujours une série ou un manga en cours |
 | **Musique** | Présente dans toutes mes sessions de travail |
