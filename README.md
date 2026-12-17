@@ -13,7 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://corentinmeire.github.io"><img src="https://img.shields.io/badge/Voir_mon_CV_%26_portfolio-0a192f?style=for-the-badge&logo=googlechrome&logoColor=64ffda&labelColor=1f6feb" alt="Voir mon CV et portfolio" /></a>
+  <a href="https://github.com/CorentinMeire/CorentinMeire.github.io/tree/main/SAE104/"><img src="https://img.shields.io/badge/CV_%26_Portfolio-0a192f?style=for-the-badge&logo=googlechrome&logoColor=64ffda&labelColor=1f6feb" alt="CV et Portfolio" /></a>
+  <a href="https://github.com/CorentinMeire/CorentinMeire.github.io/tree/main"><img src="https://img.shields.io/badge/Site_personnel-0a192f?style=for-the-badge&logo=github&logoColor=64ffda&labelColor=1f6feb" alt="Site personnel" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=%C3%80%20propos&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="À propos" />
@@ -49,7 +50,8 @@ Je me spécialise progressivement vers la **cybersécurité**. Curieux et rigour
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Projets&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Projets" />
 
-- **Site de présentation, CV et portfolio** → [corentinmeire.github.io](https://corentinmeire.github.io)
+- **CV et portfolio** → [voir ma présentation](https://github.com/CorentinMeire/CorentinMeire.github.io/tree/main/SAE104/)
+- **Site personnel** → [CorentinMeire.github.io](https://github.com/CorentinMeire/CorentinMeire.github.io/tree/main)
 - **Projets cyber / réseau** : à venir...
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Passe-temps&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Passe-temps" />
