@@ -46,7 +46,7 @@ Je me spécialise progressivement vers la **cybersécurité**. Curieux et rigour
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Projets&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Projets" />
 
 - **Site personnel** : en construction → [corentinmeire.github.io](https://corentinmeire.github.io)
-- **Projets cyber / réseau** : à venir dans les dépôts épinglés
+- **Projets cyber / réseau** : à venir...
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Passe%20-%20temps%20&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Passe-temps" />
 
