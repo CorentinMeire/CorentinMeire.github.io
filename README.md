@@ -50,12 +50,11 @@ Je me spécialise progressivement vers la **cybersécurité**. Curieux et rigour
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=En%20dehors%20du%20terminal&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="En dehors du terminal" />
 
-| | |
+| Passe-temps |
 |---|---|
 | **Anime & manga** | Toujours une série ou un manga en cours |
 | **Musique** | Présente dans toutes mes sessions de travail |
 | **Jeux vidéo** | PC, PS5 et mobile |
-| **Philosophie** | Penser, questionner, remettre en cause |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Contact&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Contact" />
 
