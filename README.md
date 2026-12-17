@@ -53,7 +53,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Contact&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Contact" />
 
 <p>
-  <a href="https://www.linkedin.com/in/TON-PROFIL"><img src="https://img.shields.io/badge/LinkedIn-112240?style=for-the-badge&logo=linkedin&logoColor=64ffda" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/corentin-meire-759791456"><img src="https://img.shields.io/badge/LinkedIn-112240?style=for-the-badge&logo=linkedin&logoColor=64ffda" alt="LinkedIn" /></a>
   <a href="mailto:corentinmeire.pro@gmail.com"><img src="https://img.shields.io/badge/corentinmeire.pro%40gmail.com-112240?style=for-the-badge&logo=gmail&logoColor=64ffda" alt="Email : corentinmeire.pro@gmail.com" /></a>
 </p>
 
