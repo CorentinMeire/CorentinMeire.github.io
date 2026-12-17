@@ -32,7 +32,7 @@
 |---|---|
 | **Réseaux** | Protocole, routage & analyse de trames (Wireshark)|
 | **Systèmes** | Linux & Windows |
-| **Programmation** | Github x Gutlab & Python (Visual Studios Code) |
+| **Programmation** | Github x Gitlab & Python (Visual Studios Code) |
 | **Électronique & transmission** | Circuits & simulation (LTspice & Waveforms) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:112240,100:0a192f&text=Projets&fontColor=64ffda&fontSize=20&fontAlign=8&fontAlignY=52" width="100%" alt="Projets" />
